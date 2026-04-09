@@ -3,11 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Global Travel - Precise Typography</title>
+    <title>Global Travel - Full Hero & Navbar</title>
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@100;400;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@100;400;600;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -35,6 +36,43 @@
             
             <div class="relative overflow-hidden rounded-xl md:rounded-2xl">
                 
+                <nav class="absolute top-0 left-0 w-full z-50 px-4 md:px-8 lg:px-12 py-6 flex items-center justify-between text-white">
+                    
+                    <div class="flex items-center space-x-4 lg:space-x-8">
+                        <div class="md:hidden">
+                            <i class="fa-solid fa-bars text-xl cursor-pointer"></i>
+                        </div>
+
+                        <div class="hidden md:flex items-center space-x-2 cursor-pointer hover:opacity-80 transition">
+                            <i class="fa-solid fa-plane"></i>
+                            <span class="text-sm font-semibold">Find Flight</span>
+                        </div>
+
+                        <div class="hidden md:flex items-center space-x-2 cursor-pointer hover:opacity-80 transition">
+                            <i class="fa-solid fa-bed"></i>
+                            <span class="text-sm font-semibold">Find Stays</span>
+                        </div>
+                    </div>
+
+                    <div class="max-[480px]:hidden absolute left-1/2 -translate-x-1/2">
+                        <img src="./assets/img/Logo.png" alt="Golobe" class="h-6 md:h-8 brightness-0 invert">
+                    </div>
+
+                    <div class="flex items-center">
+                        <div class="max-[480px]:hidden flex items-center space-x-4 md:space-x-8">
+                            <a href="#" class="text-sm font-semibold hover:underline decoration-2 underline-offset-4 transition">Login</a>
+                            <a href="#" class="bg-white text-black px-5 md:px-7 py-2 md:py-3 rounded-xl text-sm font-semibold hover:bg-gray-200 transition">
+                                Sign up
+                            </a>
+                        </div>
+
+                        <div class="min-[481px]:hidden">
+                            <img src="./assets/img/Logo.png" alt="Golobe" class="h-6 brightness-0 invert">
+                        </div>
+                    </div>
+
+                </nav>
+
                 <img 
                     src="./assets/img/Hero_Image.png" 
                     alt="Travel Background" 
@@ -47,24 +85,24 @@
                            min-[2500px]:aspect-[35/9]" 
                 />
 
-                <div class="absolute inset-0 flex flex-col items-center justify-center text-center px-4">
+                <div class="absolute inset-0 flex flex-col items-center justify-center text-center px-4 pointer-events-none">
                     
-    <span class="text-white font-light tracking-[0.2em] mb-1
-                 text-[clamp(0.75rem,1.5vw,3rem)]">
-        Helping Others
-    </span>
+                    <span class="text-white font-light tracking-[0.2em] mb-1
+                                 text-[clamp(0.75rem,1.5vw,3rem)]">
+                        Helping Others
+                    </span>
 
-    <h1 class="text-white font-semibold uppercase leading-[0.95] tracking-tight
-               text-[clamp(1.5rem,6vw,6rem)]">
-        LIVE & TRAVEL
-    </h1>
+                    <h1 class="text-white font-semibold uppercase leading-[0.95] tracking-tight
+                               text-[clamp(1.5rem,6vw,7rem)]">
+                        LIVE & TRAVEL
+                    </h1>
 
-    <p class="text-white/80 font-normal mt-2 md:mt-4
-              text-[clamp(0.7rem,1.2vw,1.25rem)]">
-        Special offers to suit your plan
-    </p>
+                    <p class="text-white/80 font-normal mt-2 md:mt-4
+                              text-[clamp(0.7rem,1.2vw,1.25rem)]">
+                        Special offers to suit your plan
+                    </p>
 
-</div>
+                </div>
 
             </div>
 
