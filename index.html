@@ -3,10 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Global Travel - Ultra Responsive Hero</title>
+    <title>Global Travel - Precise Typography</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@100;400;900&display=swap" rel="stylesheet">
+    
     <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        archivo: ['Archivo', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
 </head>
-<body class="bg-gray-100"> 
+<body class="bg-gray-100 font-archivo"> 
 
     <main class="w-full min-h-screen">
         
@@ -22,7 +38,7 @@
                 <img 
                     src="./assets/img/Hero_Image.png" 
                     alt="Travel Background" 
-                    class="w-full object-cover brightness-90
+                    class="w-full object-cover brightness-[0.7]
                            aspect-[4/3] 
                            md:aspect-[16/7] 
                            lg:aspect-[21/9] 
@@ -31,8 +47,24 @@
                            min-[2500px]:aspect-[35/9]" 
                 />
 
-                <div class="absolute inset-0">
-                    </div>
+                <div class="absolute inset-0 flex flex-col items-center justify-center text-center px-4">
+                    
+    <span class="text-white font-light tracking-[0.2em] mb-1
+                 text-[clamp(0.75rem,1.5vw,3rem)]">
+        Helping Others
+    </span>
+
+    <h1 class="text-white font-semibold uppercase leading-[0.95] tracking-tight
+               text-[clamp(1.5rem,6vw,6rem)]">
+        LIVE & TRAVEL
+    </h1>
+
+    <p class="text-white/80 font-normal mt-2 md:mt-4
+              text-[clamp(0.7rem,1.2vw,1.25rem)]">
+        Special offers to suit your plan
+    </p>
+
+</div>
 
             </div>
 
